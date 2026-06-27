@@ -34,4 +34,5 @@ My undergraduate research is currently under review. Its code, data and detailed
 
 ## Contact
 
+- LinkedIn: [linkedin.com/in/uomaiguyi](https://www.linkedin.com/in/uomaiguyi/)
 - Email: [Guyi0312@outlook.com](mailto:Guyi0312@outlook.com)
